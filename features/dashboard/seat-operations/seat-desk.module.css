@@ -1,0 +1,72 @@
+/*
+Token values from Loopo, Ingot UI (ingotui.com). No icons or components copied.
+
+MIT License
+
+Copyright (c) 2026 Ingot UI (ingotui.com)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+*/
+.desk {
+  --fu-surface: #ffffff;
+  --fu-line: #ececec;
+  --fu-ink: #202020;
+  --fu-muted: #747474;
+  --fu-accent: #fd4b23;
+  padding: 16px;
+  border: 1px solid var(--fu-line);
+  border-radius: 14px;
+  background: var(--fu-surface);
+  color: var(--fu-ink);
+  overflow-wrap: anywhere;
+}
+:global(.dark) .desk {
+  color-scheme: dark;
+  --fu-surface: #161616;
+  --fu-line: #262626;
+  --fu-ink: #ededed;
+  --fu-muted: #999999;
+  --fu-accent: #d63f1c;
+}
+.desk :is(input, select) {
+  min-height: 44px;
+  max-width: 100%;
+  border-color: var(--fu-muted);
+  border-radius: 8px;
+  background-color: var(--fu-surface);
+  color: var(--fu-ink);
+  font-size: 16px;
+}
+.desk button {
+  min-height: 44px;
+  max-width: 100%;
+}
+.desk :is(input, select, button, a):focus-visible {
+  outline: 2px solid var(--fu-accent);
+  outline-offset: 2px;
+}
+.desk :is(input, select, button):disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+.count {
+  margin-top: 6px;
+  color: var(--fu-muted);
+  font-size: 13px;
+}
